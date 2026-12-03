@@ -1,5 +1,9 @@
 # ND2Studio
 
+[![CI](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/actions/workflows/ci.yml/badge.svg)](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/actions/workflows/ci.yml)
+[![Release](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/actions/workflows/release.yml/badge.svg)](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](LICENSE)
+
 **Free, fast, zero-code desktop studio for Nikon Confocal microscopy (`ND2` ↔ `OME-TIFF` / `BigTIFF` / `PNG`).**
 
 Designed for wet-lab biologists and imaging cores: drag and drop massive 10–30+ GB Nikon `.nd2` or exported Nikon BigTIFF files to convert formats bidirectionally, split multipoint acquisitions, compute Z-projections (`MIP` / `Mean`), inspect microscope metadata, and export publication-ready pseudocolor PNG previews with calibrated scale bars—using streaming I/O so your laptop never runs out of RAM.
@@ -8,7 +12,7 @@ Designed for wet-lab biologists and imaging cores: drag and drop massive 10–30
 
 ## Download (No Coding Required)
 
-Grab the latest installer for your system from [**GitHub Releases**](../../releases):
+Grab the latest installer for your system from [**GitHub Releases**](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/releases/latest):
 
 - **macOS (Apple Silicon)**: `ND2Studio-<version>-macOS-arm64.dmg` — drag **ND2Studio.app** to Applications
 - **Windows (64-bit)**: `ND2Studio-<version>-Windows-x64-Setup.exe` — double-click to install (adds Desktop, Start Menu, and Right-Click **Send to** shortcuts; no admin rights required)
