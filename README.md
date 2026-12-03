@@ -1,22 +1,43 @@
+<div align="center">
+
+<img src="assets/icon.png" alt="ND2Studio icon" width="96" />
+
 # ND2Studio
+
+**Free, fast, zero-code desktop studio for Nikon Confocal microscopy (`ND2` ↔ `OME-TIFF` / `BigTIFF` / `PNG`).**
 
 [![CI](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/actions/workflows/ci.yml/badge.svg)](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/actions/workflows/ci.yml)
 [![Release](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/actions/workflows/release.yml/badge.svg)](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Shunyi-Stanley-Zhuo/ND2Studio/total?color=0f766e)](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](LICENSE)
 
-**Free, fast, zero-code desktop studio for Nikon Confocal microscopy (`ND2` ↔ `OME-TIFF` / `BigTIFF` / `PNG`).**
+<br />
+
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-Apple_Silicon_(.dmg)-111827?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/releases/download/v1.0.0/ND2Studio-1.0.0-macOS-arm64.dmg)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-64--bit_Setup.exe-0f766e?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/releases/download/v1.0.0/ND2Studio-1.0.0-Windows-x64-Setup.exe)
+[![Windows Portable ZIP](https://img.shields.io/badge/Windows_Portable-ZIP_(No_Install)-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/releases/download/v1.0.0/ND2Studio-1.0.0-Windows-x64-Portable.zip)
+
+</div>
+
+---
 
 Designed for wet-lab biologists and imaging cores: drag and drop massive 10–30+ GB Nikon `.nd2` or exported Nikon BigTIFF files to convert formats bidirectionally, split multipoint acquisitions, compute Z-projections (`MIP` / `Mean`), inspect microscope metadata, and export publication-ready pseudocolor PNG previews with calibrated scale bars—using streaming I/O so your laptop never runs out of RAM.
 
 ---
 
-## Download (No Coding Required)
+## Direct Download (v1.0.0 — No Coding Required)
 
-Grab the latest installer for your system from [**GitHub Releases**](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/releases/latest):
+| Platform | Direct Download | Size | How to Install |
+|---|---|---|---|
+| **macOS (Apple Silicon)** | [**ND2Studio-1.0.0-macOS-arm64.dmg**](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/releases/download/v1.0.0/ND2Studio-1.0.0-macOS-arm64.dmg) | 47.6 MB | Open `.dmg` and drag **ND2Studio.app** to **Applications** |
+| **Windows (64-bit Installer)** | [**ND2Studio-1.0.0-Windows-x64-Setup.exe**](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/releases/download/v1.0.0/ND2Studio-1.0.0-Windows-x64-Setup.exe) | 43.1 MB | Double-click to install (adds Desktop, Start Menu & Right-click **Send to** shortcuts; no admin rights needed) |
+| **Windows (Portable ZIP)** | [**ND2Studio-1.0.0-Windows-x64-Portable.zip**](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/releases/download/v1.0.0/ND2Studio-1.0.0-Windows-x64-Portable.zip) | 63.8 MB | Unzip anywhere and double-click `ND2Studio.exe` |
 
-- **macOS (Apple Silicon)**: `ND2Studio-<version>-macOS-arm64.dmg` — drag **ND2Studio.app** to Applications
-- **Windows (64-bit)**: `ND2Studio-<version>-Windows-x64-Setup.exe` — double-click to install (adds Desktop, Start Menu, and Right-Click **Send to** shortcuts; no admin rights required)
-- **Windows Portable**: `ND2Studio-<version>-Windows-x64-Portable.zip` — unzip and run `ND2Studio.exe`
+> **First-Launch Tip (Unsigned Open-Source App)**
+> - **macOS**: If macOS says *"ND2Studio is damaged / cannot be verified"*, run `xattr -cr /Applications/ND2Studio.app` in Terminal (or Right-click → Open).
+> - **Windows**: If Windows SmartScreen pops up, click **More info** → **Run anyway**.
+
+All versions and checksums are also listed on [**GitHub Releases**](https://github.com/Shunyi-Stanley-Zhuo/ND2Studio/releases).
 
 ---
 
