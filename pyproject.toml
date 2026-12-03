@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nd2studio"
+version = "1.0.0"
+description = "Cross-platform Nikon Confocal ND2 <-> OME-TIFF & BigTIFF multipoint converter studio."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "limnd2>=0.4.9",
+    "tifffile>=2026.3.3",
+    "numpy>=2.0.0",
+    "pillow>=12.0.0",
+    "PySide6-Essentials>=6.7.0",
+]
+
+[project.scripts]
+nd2studio = "nd2studio.cli:main"
+nd2studio-gui = "nd2studio.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
